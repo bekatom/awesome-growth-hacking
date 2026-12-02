@@ -51,6 +51,7 @@ BTC: 15gvhb6DUTAeGGXVLpjv2fcgkMoUFUqe8f
 * [Growth hacking tools By Roy Povarchik](https://docs.google.com/spreadsheets/u/4/d/1LCZLON8UixqyShHePN304KnTjCtGMCXzwSyTNvWRYSs/htmlview?sle=true#) - SpreadSheet
 * [Growth rocks](http://growthrocks.com/blog/growth-hacking-tools/?utm_campaign=Growth-Hacking-Tools&utm_medium=cpc&utm_source=facebook&utm_content=rtg-desktop)
 * [GetAppNiche](https://getappniche.com/) - iOS app market intelligence for revenue estimates, ASO keywords, competitor ads, reviews, and niche research
+* [Shopify Store Products & Apps Analyzer](https://apify.com/outstanding_people_bgp/shopify-store-products-apps-analyzer) - Zero-proxy competitor intelligence tool for Shopify stores: extracts full product catalogs, pricing/discount/stock KPIs, theme details, and 69+ installed marketing & ecommerce apps.
 * [Pay with that tweet](http://www.paywithatweet.com/)
 * [Colibri](https://colibri.io/)
 * [Click to tweet](https://clicktotweet.com/)
