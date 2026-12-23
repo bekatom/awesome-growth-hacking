@@ -55,7 +55,6 @@ BTC: 15gvhb6DUTAeGGXVLpjv2fcgkMoUFUqe8f
 * [Colibri](https://colibri.io/)
 * [Click to tweet](https://clicktotweet.com/)
 * [MixRank](https://mixrank.com/)
-* [twilighter](http://www.appsumo.com/twilighter/?rf=brws)
 * [Hellobar](https://www.hellobar.com/)
 * [Bounceexchange](http://www.bounceexchange.com/)
 * [Kissmetrics](https://www.kissmetrics.com/)
@@ -68,8 +67,6 @@ BTC: 15gvhb6DUTAeGGXVLpjv2fcgkMoUFUqe8f
 * [NotFair](https://github.com/nowork-studio/notfair-plugin) - Open-source Claude Code agent skills for SEO, Google Ads, and Meta Ads; connects to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP (MIT)
 * [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) - Independent X (Twitter) data API for search, follower export, monitors, and MCP.
 * [PageGuard](https://pageguard.org) - Free website health scanner: instant SEO audit, Core Web Vitals, and accessibility check. Fix issues hurting your organic growth and conversions. No login required.
-* [GEOScore](https://geoscoreai.com/) - AI search visibility scanner that checks how your website performs in AI search engines (ChatGPT, Perplexity, Gemini). Free scan with 11 technical checks.
-* [Awesome GEO](https://github.com/henu-wang/awesome-geo) - Curated list of Generative Engine Optimization resources
 * [SocialBu](https://socialbu.com/) - AI-powered social media management and automation platform for scheduling, publishing, and growing your social presence.
 * [Overloop CLI](https://github.com/sortlist/overloop-cli) - AI-powered outbound engine. Source contacts (450M+), run email + LinkedIn campaigns, enroll prospects. CLI with JSON output.
 * [Max CLI](https://github.com/sortlist/max-cli) - B2B intent signal monitoring. Track LinkedIn engagement, keyword posters, job changers, funding events. CLI with JSON output.
@@ -79,13 +76,14 @@ BTC: 15gvhb6DUTAeGGXVLpjv2fcgkMoUFUqe8f
 * [MarketiStats](https://marketistats.com) - Multi-channel marketing analytics dashboard (social, SEO, outreach, affiliates, paid ads) for SaaS founders
 * [Beton Inspector](https://github.com/getbeton/inspector) - Open-source revenue intelligence; scores accounts from PostHog product signals + CRM and surfaces the warmest leads for sales.
 * [LinkPost](https://linkpost.gg) - AI-powered LinkedIn post writer that predicts virality before publishing using 1M+ posts and 300+ factors.
+* [WorkEmailFinder](https://workemailfinder.com) - Find a company's work email format and check addresses before outreach: free email permutator, CSV list cleaner and SPF/DMARC checker, plus a remote MCP server.
 
 #### Books
 * [The Lean Startup](http://www.amazon.com/The-Lean-Startup-Entrepreneurs-Continuous/dp/0307887898/ref=sr_1_1?ie=UTF8&qid=1407249176&sr=8-1&keywords=lean+startup&tag=zeef-20)
 * [The Four Steps to the Epiphany](http://www.amazon.com/Four-Steps-Epiphany-Steve-Blank/dp/0989200507/ref=sr_1_1?ie=UTF8&qid=1407249162&sr=8-1&keywords=steps+to+the+epiphany&tag=zeef-20)
 * [Lean Analytics: Use Data to Build a Better Startup Faster](http://www.amazon.com/Lean-Analytics-Better-Startup-Faster-ebook/dp/B00AG66LTM/ref=sr_1_1?s=digital-text&ie=UTF8&qid=1407249124&sr=1-1&keywords=lean+analytics&tag=zeef-20)
 * [Startup Growth Engines: Case Studies of How Today's Most Successful Startups Unlock Extraordinary Growth](http://www.amazon.com/Startup-Growth-Engines-Successful-Extraordinary-ebook/dp/B00LA95B68/ref=sr_1_2?ie=UTF8&qid=1407249188&sr=8-2&keywords=growth+hacking&tag=zeef-20)
-* [Hooked: How to Build Habit-Forming Products](http://www.amazon.com/Hooked-How-Build-Habit-Forming-Products-ebook/dp/B00HJ4A43S?tag=zeef-20)
+* [Hooked: How to Build Habit-Forming Products](https://www.nirandfar.com/hooked/)
 * [UX for Lean Startups: Faster, Smarter User Experience Research and Design](http://www.amazon.com/UX-Lean-Startups-Experience-Research-ebook/dp/B00CMFJZ1Q/ref=sr_1_2?s=digital-text&ie=UTF8&qid=1407249124&sr=1-2&keywords=lean+analytics&tag=zeef-20)
 * [Thinking, Fast and Slow](http://www.amazon.com/Thinking-Fast-Slow-Daniel-Kahneman/dp/0374533555/ref=sr_1_1?ie=UTF8&qid=1407249259&sr=8-1&keywords=thinking+fast+and+slow&tag=zeef-20)
 * [Influence: The Psychology of Persuasion, Revised Edition](http://www.amazon.com/Influence-Psychology-Persuasion-Revised-Edition/dp/006124189X/ref=sr_1_1?ie=UTF8&qid=1407249302&sr=8-1&keywords=the+psychology+of+persuasion&tag=zeef-20)
@@ -100,7 +98,7 @@ BTC: 15gvhb6DUTAeGGXVLpjv2fcgkMoUFUqe8f
 
 #### Growth Hackers 
 * [Growth Hackers](https://clarity.fm/growth-hacking)
-* [Experts to follow](https://growthhackers.com/questions/ask-gh-if-you-could-get-one-hour-of-free-advising-from-any-growth-expert-who-would-you-choose/)
+* [Experts to follow](https://web.archive.org/web/20211012110237/https://growthhackers.com/questions/ask-gh-if-you-could-get-one-hour-of-free-advising-from-any-growth-expert-who-would-you-choose/)
 * [Who are some notable growth hackers ?](http://www.quora.com/Who-are-some-notable-growth-hackers) - Quora
 * [List of Growth hackers](http://startitup.co/guides/628/list-of-growth-hackers)
 * [Twitter Growth Hackers List](https://twitter.com/ukituki/lists/growth-hackers)
@@ -120,7 +118,7 @@ BTC: 15gvhb6DUTAeGGXVLpjv2fcgkMoUFUqe8f
 * [Former Facebook & Twitter Growth Expert Andy Johns Shares Scaling Tips](https://www.youtube.com/watch?v=eqeS8US10_k&feature=youtu.be)
 
 #### Growth Hacking with Referrals
-* [5 Tips for a Successful Customer Referral Program](https://www.salesforce.com/blog/2013/08/customer-referral-program.html?utm_content=buffer2ca36&utm_source=buffer&utm_medium=twitter&utm_campaign=Buffer)
+* [5 Tips for a Successful Customer Referral Program](https://web.archive.org/web/20200806141055/https://www.salesforce.com/blog/2013/08/customer-referral-program.html)
 * [How Dancing Cats and Loving Customers increased Strikingly’s customer referrals by +200%](http://www.referralsaasquatch.com/what-do-dancing-cats-loving-customers-and-strikingly-have-in-common/)
 * [Dropbox And Referrals Question](http://www.quora.com/How-effective-is-Dropboxs-referral-program-at-bringing-in-*paying*-users-i-e-how-many-subscribers-do-they-have) - Quora
 * [Rules of Referrals](http://www.slideshare.net/500startups/09-ivan-kirigin-yes-graph-final?ref=http://growthhackers.com/slides/27-referral-program-hack-tics-in-20-minutes-by-ivan-kirigin)
@@ -132,10 +130,9 @@ BTC: 15gvhb6DUTAeGGXVLpjv2fcgkMoUFUqe8f
 * [Growth hacker myth](http://techcrunch.com/2012/12/08/defining-a-growth-hacker-6-myths-about-growth-hackers/)
 * [Top 10 Consumer Internet Growth Hacks](http://www.quora.com/What-are-the-Top-10-Consumer-Internet-Growth-Hacks-that-have-been-A-B-tested) - Quora
 * [Dropbox Growth Hacking](https://blog.kissmetrics.com/dropbox-hacked-growth/)
-* [21 Growth Hacking Tactics](http://yongfook.com/actionable-growth-hacking-tactics.html)
+* [21 Growth Hacking Tactics](https://web.archive.org/web/20190723100540/https://www.yongfook.com/actionable-growth-hacking-tactics.html)
 * [Lessons From Growth Hackers](https://blog.kissmetrics.com/lessons-from-growth-hackers/)
 * [The Startup Pyramid](http://www.startup-marketing.com/the-startup-pyramid/)
-* [Product Market Fit](http://leanstack.com/achievingproductmarketfit/)
 * [Product Market Fit](http://www.quora.com/How-do-you-define-Product-Market-Fit) - Quora
 * [Place to Start Acquiring Users](http://www.growhack.com/2012/11/12/places-to-start-acquiring-users/?utm_content=bufferbaf95&utm_source=buffer&utm_medium=twitter&utm_campaign=Buffer)
 * [A guide to getting everlasting traffic with keyword research](http://thenextweb.com/socialmedia/2014/02/28/get-found-guide-getting-everlasting-traffic-keyword-research/#!AxNSR)
@@ -144,7 +141,7 @@ BTC: 15gvhb6DUTAeGGXVLpjv2fcgkMoUFUqe8f
 * [The Hacker's Guide to User Acquisition](http://austenallred.com/user-acquisition/book/chapter/press/)
 * [The Growth Hacking Experiment](http://www.keeping.com/growth-hacking/)
 * [A Framework For Maximizing Startup Marketing Effectiveness](http://tomtunguz.com/building-a-customer-acquisition-machine/)
-* [11 Lead Generation Tactics](http://blog.proofhq.com/11-lead-generation-tactics-006449/)
+* [11 Lead Generation Tactics](https://web.archive.org/web/20160419222702/http://blog.proofhq.com:80/11-lead-generation-tactics-006449/)
 * [18 Resources to Help You Become Amazing At User Acquisition](https://blog.kissmetrics.com/resources-for-customer-acquisition/)
 * [An Epic List of 100 Growth Hacks for Startups](http://www.searchenginejournal.com/epic-list-100-growth-hacks-startups/118690/?replytocom=1968614)
 * [Why teams get stuck with inbound marketing](https://medium.com/point-nine-news/5-reasons-why-your-team-gets-stuck-with-inbound-marketing-2a401e4d8de)
@@ -154,7 +151,7 @@ BTC: 15gvhb6DUTAeGGXVLpjv2fcgkMoUFUqe8f
 * [#1 SaaS Growth Hack](https://www.waltervoronovic.com/saas-growth-hacks/)
 
 #### Other
-* [European Investors List](https://docs.google.com/spreadsheets/d/10S7_jBpRoWuNMnOYpkjFJArt76dPhFw0tIR7E_ndgnk/edit?pli=1#gid=0)  - SpreadSheet
+* [European Investors List](https://web.archive.org/web/20170624063500/https://docs.google.com/spreadsheets/d/10S7_jBpRoWuNMnOYpkjFJArt76dPhFw0tIR7E_ndgnk/edit)  - SpreadSheet
 * [Growth-hacking-guide](https://github.com/squareboat/growth-hacking-guide)
 
  
