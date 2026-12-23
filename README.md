@@ -64,7 +64,7 @@ BTC: 15gvhb6DUTAeGGXVLpjv2fcgkMoUFUqe8f
 * [Optimizely](https://www.optimizely.com/)
 * [Growthverse](http://www.growthverse.com/welcome)
 * [Chrome extension for growth hackers](http://growthrocks.com/blog/chrome-extensions/)
-* [Ladder](https://ladder.io)
+* [Ladder](https://ladder.io) * [Cotton for Digital Marketers](https://www.heycotton.app/for/digital-marketers) - Chrome extension that sets up ads up to Publish, plans a month of posts you approve, watches rivals, and puts the numbers on one page; it never sends, posts, pays or deletes on its own
 * [NotFair](https://github.com/nowork-studio/notfair-plugin) - Open-source Claude Code agent skills for SEO, Google Ads, and Meta Ads; connects to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP (MIT)
 * [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) - Independent X (Twitter) data API for search, follower export, monitors, and MCP.
 * [PageGuard](https://pageguard.org) - Free website health scanner: instant SEO audit, Core Web Vitals, and accessibility check. Fix issues hurting your organic growth and conversions. No login required.
