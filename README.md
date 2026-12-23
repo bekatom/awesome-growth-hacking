@@ -50,6 +50,7 @@ BTC: 15gvhb6DUTAeGGXVLpjv2fcgkMoUFUqe8f
 * [AnswerLens](https://app.sfdj.net/) - Audits public B2B SaaS evidence gaps before growth teams rewrite pricing, proof, docs, or trust pages.
 * [Growth hacking tools By Roy Povarchik](https://docs.google.com/spreadsheets/u/4/d/1LCZLON8UixqyShHePN304KnTjCtGMCXzwSyTNvWRYSs/htmlview?sle=true#) - SpreadSheet
 * [Growth rocks](http://growthrocks.com/blog/growth-hacking-tools/?utm_campaign=Growth-Hacking-Tools&utm_medium=cpc&utm_source=facebook&utm_content=rtg-desktop)
+* [SellVivid Seller Tools](https://sellvivid.com/tools) - Free browser-based ecommerce listing, image compliance and seller utility tools for marketplace growth teams.
 * [GetAppNiche](https://getappniche.com/) - iOS app market intelligence for revenue estimates, ASO keywords, competitor ads, reviews, and niche research
 * [Pay with that tweet](http://www.paywithatweet.com/)
 * [Colibri](https://colibri.io/)
