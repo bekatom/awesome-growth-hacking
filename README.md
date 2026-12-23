@@ -48,6 +48,7 @@ BTC: 15gvhb6DUTAeGGXVLpjv2fcgkMoUFUqe8f
 * [List of growth hacking tools](http://blog.twoodo.com/14/huge-epic-list-of-growth-hacking-tools-for-non-coders/)
 * [35 Growth Hacking Tools](https://blog.kissmetrics.com/35-growth-hacking-tools/)
 * [AnswerLens](https://app.sfdj.net/) - Audits public B2B SaaS evidence gaps before growth teams rewrite pricing, proof, docs, or trust pages.
+* [RedCopilot](https://redcopilot.certifiedkarma.com/) - AI chat over recent Reddit data for audience research: what people in a niche discuss and trending posts per subreddit.
 * [Growth hacking tools By Roy Povarchik](https://docs.google.com/spreadsheets/u/4/d/1LCZLON8UixqyShHePN304KnTjCtGMCXzwSyTNvWRYSs/htmlview?sle=true#) - SpreadSheet
 * [Growth rocks](http://growthrocks.com/blog/growth-hacking-tools/?utm_campaign=Growth-Hacking-Tools&utm_medium=cpc&utm_source=facebook&utm_content=rtg-desktop)
 * [GetAppNiche](https://getappniche.com/) - iOS app market intelligence for revenue estimates, ASO keywords, competitor ads, reviews, and niche research
